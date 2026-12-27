@@ -64,7 +64,7 @@ main{max-width:1000px;margin:0 auto;padding:28px 20px 80px}
 .item.done{border-color:rgba(46,204,113,.45)}
 .qh{width:100%;font:inherit;text-align:start;display:flex;gap:12px;align-items:center;background:none;border:0;color:var(--text);padding:14px 16px;cursor:pointer;font-weight:700}
 .qh .t{flex:1}
-.lv{font-size:.72rem;font-weight:700;border-radius:99px;padding:1px 10px;white-space:nowrap}
+.lv{font-size:.75rem;font-weight:700;border-radius:99px;padding:1px 10px;white-space:nowrap}
 .lv.e{background:rgba(46,204,113,.15);color:var(--green)}.lv.m{background:rgba(255,192,72,.15);color:var(--amber)}.lv.h{background:rgba(255,107,107,.15);color:var(--red)}
 .chev{transition:transform .2s;color:var(--muted)}
 .item.open .chev{transform:rotate(180deg)}
@@ -691,5 +691,9 @@ render();projs();
 var s=n.nodeValue,re=/(^|\s)\u0648(?=\s|$)/g,last=0,m;while((m=re.exec(s))){var at=m.index+m[1].length;f.appendChild(document.createTextNode(s.slice(last,at)));var sp=document.createElement('span');sp.className='w';sp.textContent='\u0648';f.appendChild(sp);last=at+1}f.appendChild(document.createTextNode(s.slice(last)));p.replaceChild(f,n)}else if(n.nodeType===1&&n.className!=='w'){var c=n.firstChild;while(c){var nx=c.nextSibling;fix(c);c=nx}}}
 var busy=false;function run(){if(busy)return;busy=true;fix(document.body);busy=false}
 new MutationObserver(function(ms){if(busy)return;busy=true;ms.forEach(function(m){m.addedNodes.forEach(fix)});busy=false}).observe(document.body,{childList:true,subtree:true});run()})();</script>
+<style>/* phone pass: 44px targets and the 12px text floor */
+.iua-brand,.iua-fam,.brand,.brand-link{min-height:44px;display:inline-flex;align-items:center}
+footer a,.socials a,.social{min-height:44px;min-width:44px}
+</style>
 </body>
 </html>
